@@ -1,5 +1,121 @@
-n=int(input())
-for i in range(n):
-    for j in range(n):
+n=5
+for i in range(n+1):
+    for j in range(n+1):
         print('*',end="")
     print()
+print("--------------")
+for i in range(n+1):
+    for j in range(i+1):
+        print('*',end="")
+    print()
+print("---------------")
+for i in range(1,n+1):
+    for j in range(1,i+1):
+        print(j,end="")
+    print()
+print("----------------")
+for i in range(1,n+1):
+    for j in range(1,i+1):
+        print(i,end="")
+    print()
+print("-----------------")
+for i in range(n+1,0,-1):
+    for j in range(i):
+        print('*',end="")
+    print()
+print("-----------------")
+for i in range(n+1,0,-1):
+    for j in range(1,i+1):
+        print(j,end="")
+    print()
+print("-----------------")
+for i in range(0,n+1):
+    for j in range(n+1-i):
+        print(" ",end="")
+    for k in range(2*i+1):
+        print('*',end="")
+    print()
+print("------------------")
+for i in range(n+1,0,-1):
+    for j in range(n+1-i):
+        print(" ",end="")
+    for j in range(2*i-1):
+        print("*",end="")
+    print()
+print("-------------------")
+for i in range(n):
+    for j in range(i+1):
+        print((i+j+1)%2,end='')
+    print()
+print("--------------------")
+def numToChar(n):
+    return chr(n+65)
+for i in range(n):
+    for j in range(n-i-1):
+        print(" ",end="")
+    for j in range(i):
+        print(numToChar(j),end="")
+    for j in range(i,-1,-1):
+        print(numToChar(j),end="")
+    print()
+print("--------------------")
+def numToChar(n):
+    return chr(n+65)
+n=5
+k=n-1
+for i in range(n):
+    for j in range(i+1):
+        print(numToChar(k+j),end="")
+    k-=1
+    print()
+print("--------------------")
+for i in range(2*n):
+    if i<n:
+        for j in range(n-i):
+            print('*',end="")
+        for j in range(2*i):
+            print(" ",end="")
+        for j in range(n-i,0,-1):
+            print("*",end="")
+    else:
+        for j in range(i-n+1,):
+            print('*',end="")
+        for j in range((2*n-i-1)*2):
+            print(" ",end="")
+        for j in range(i-n+1):
+            print("*",end="")
+    print()
+print("--------------------")
+for i in range(2*n-1):
+    if i<n:
+        for j in range(i+1):
+            print('*',end="")
+        for j in range((n-i-1)*2):
+            print(" ",end="")
+        for j in range(i+1):
+            print("*",end="")
+    else:
+        for j in range(2*n-i-1):
+            print('*',end="")
+        for j in range((i-n+1)*2):
+            print(" ",end="")
+        for j in range(2*n-i-1):
+            print("*",end="")
+    print()
+print("-----------------------")
+for i in range(n):
+    for j in range(n):
+        if i==0 or j==0 or i==n-1 or j==n-1:
+            print("*",end="")
+        else:
+            print(" ",end="")
+    print()
+print('---------------------------')
+for i in range(2*n-1):
+    for j in range(2*n-1):
+        rows=min(i,2*n-2-i)
+        cols=min(j,2*n-2-j)
+        ans=min(rows,cols)
+        print(n-ans,end="")
+    print()
+        
